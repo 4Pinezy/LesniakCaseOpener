@@ -636,8 +636,13 @@ button {
 }
 
 .lightbox img {
-    max-width: 95vw;
-    max-height: 90vh;
+    display: block;
+
+    width: auto;
+    height: auto;
+
+    max-width: 90vw;
+    max-height: 85vh;
 
     object-fit: contain;
 
