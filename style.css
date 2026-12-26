@@ -73,7 +73,9 @@ body::after {
     bottom: 0;
     right: -150px;
 }
-
+:root {
+    color-scheme: dark;
+}
 /* DEKORACJE */
 
 .photo-decorations {
